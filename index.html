@@ -2,261 +2,101 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#08110d" />
-    <meta name="description" content="Nakul Chaudhary's daily AI briefing and practical AI courses." />
-    <title>Nakul AI — Daily AI Intelligence</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#04211a" />
+    <title>Nakul Chaudhary | Learn AI in plain language</title>
+    <meta name="description" content="Nakul Chaudhary teaches AI in plain language. Read the latest AI news, take a course, and find free resources." />
+    <meta property="og:title" content="Nakul Chaudhary teaches AI in plain language" />
+    <meta property="og:description" content="The latest AI news, courses and free resources in one place." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2304211a'/%3E%3Cg fill='%23fff'%3E%3Ccircle cx='7' cy='7' r='4'/%3E%3Ccircle cx='7' cy='16' r='4'/%3E%3Ccircle cx='7' cy='25' r='4'/%3E%3Ccircle cx='25' cy='7' r='4'/%3E%3Ccircle cx='25' cy='16' r='4'/%3E%3Ccircle cx='25' cy='25' r='4'/%3E%3C/g%3E%3Ccircle cx='16' cy='16' r='4' fill='%2322d47e'/%3E%3C/svg%3E" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Hanken+Grotesk:wght@400..700&display=swap" />
+    <link rel="stylesheet" href="styles.css" />
+    <script>document.documentElement.classList.add("js");</script>
   </head>
   <body>
-    <header class="site-header" id="top">
-      <div class="header-inner">
-        <a class="brand" href="#top" aria-label="Nakul AI home">
-          <span class="brand-mark"><span></span><span></span><span></span></span>
-          <span>Nakul<span>AI</span></span>
-        </a>
-        <nav class="main-nav" id="mainNav" aria-label="Main navigation">
-          <a href="#updates">Daily AI</a>
-          <a href="#learn">Learn</a>
-          <a href="#tools">AI tools</a>
-          <a href="#about">About</a>
-        </nav>
-        <div class="header-actions">
-          <a class="login-link" href="#community">Sign in</a>
-          <a class="header-cta" href="#community">Get daily updates <span>↗</span></a>
-        </div>
-        <button class="menu-button" id="menuButton" type="button" aria-label="Toggle navigation" aria-expanded="false">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
+    <a class="skip" href="#main">Skip to content</a>
+    <canvas id="field" aria-hidden="true"></canvas>
+
+    <header class="bar">
+      <a class="name" href="#top">Nakul Chaudhary</a>
+      <nav aria-label="Main">
+        <a href="#courses">Courses</a>
+        <a href="#news">News</a>
+        <a href="#resources">Resources</a>
+        <a href="#follow">Follow</a>
+      </nav>
     </header>
 
-    <main>
-      <section class="hero">
-        <div class="hero-grid"></div>
-        <div class="hero-glow glow-left"></div>
-        <div class="hero-glow glow-right"></div>
-        <div class="hero-inner">
-          <div class="hero-copy reveal">
-            <p class="eyebrow"><span class="live-dot"></span> Daily AI intelligence</p>
-            <h1>Understand AI.<br /><em>Move ahead.</em></h1>
-            <p class="hero-lede">One clear daily briefing about the tools, ideas and breakthroughs shaping the future of work.</p>
-            <div class="hero-actions">
-              <a class="button button-primary" href="#updates">Read today's briefing <span>→</span></a>
-              <a class="button button-secondary" href="#learn">Explore courses</a>
-            </div>
-            <div class="hero-proof">
-              <div class="proof-avatars" aria-hidden="true"><span>AK</span><span>RM</span><span>PS</span><span>+</span></div>
-              <div><strong>Join 12,000+ curious minds</strong><small>Learning what matters in AI</small></div>
-            </div>
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="stage" data-shape="name" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <div>
+            <h1>I'm Nakul Chaudhary. I teach AI in plain language.</h1>
+            <p class="actions">
+              <a class="button" href="#news">Read the latest news</a>
+              <a class="text-link" href="#courses">See the courses</a>
+            </p>
           </div>
-
-          <div class="hero-visual reveal" aria-label="AI briefing dashboard preview">
-            <div class="visual-shell">
-              <div class="visual-topbar">
-                <div class="window-brand"><span class="mini-mark">N</span><strong>Nakul AI</strong></div>
-                <div class="window-status"><span></span> Briefing live</div>
-              </div>
-              <div class="visual-body">
-                <aside class="visual-sidebar">
-                  <button class="visual-nav active" type="button"><i>⌂</i><span>Overview</span></button>
-                  <button class="visual-nav" type="button"><i>✦</i><span>Daily updates</span></button>
-                  <button class="visual-nav" type="button"><i>▦</i><span>Tool library</span></button>
-                  <button class="visual-nav" type="button"><i>◎</i><span>My courses</span></button>
-                </aside>
-                <div class="visual-content">
-                  <div class="visual-heading">
-                    <div><small>WEDNESDAY, 31 DECEMBER</small><h3>Good morning</h3></div>
-                    <span class="visual-avatar">NC</span>
-                  </div>
-                  <article class="briefing-card">
-                    <div class="briefing-head"><span>AI DAILY • #247</span><small>3 min read</small></div>
-                    <h4>What changed in AI this week</h4>
-                    <p>Five meaningful updates and the one practical workflow you should try today.</p>
-                    <div class="briefing-signal"><i></i><i></i><i></i><i></i><i></i></div>
-                  </article>
-                  <div class="visual-metrics">
-                    <article><small>TOOLS TRACKED</small><strong>184</strong><span>+12 this week</span></article>
-                    <article><small>BRIEFINGS</small><strong>247</strong><span>Daily since 2024</span></article>
-                    <article class="chart-card"><small>LEARNING ACTIVITY</small><div class="spark-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
-                  </div>
-                </div>
-              </div>
+          <form class="lab" id="lab">
+            <p>AI makes a picture by starting with noise and cleaning it up, one step at a time. Drag the slider to see it, or draw your own name.</p>
+            <label class="step" for="step"><span>Cleaning step</span> <output id="stepOut" for="step">30 of 30</output></label>
+            <input type="range" id="step" min="0" max="30" value="30" />
+            <div class="draw">
+              <label class="sr" for="word">Your name</label>
+              <input type="text" id="word" maxlength="14" placeholder="Your name" autocomplete="off" />
+              <button class="button" type="submit">Draw it</button>
             </div>
-            <div class="floating-card floating-update"><span class="pulse-dot"></span><div><small>NEW BRIEFING</small><strong>AI Daily #247</strong></div></div>
-            <div class="floating-card floating-course"><span class="course-ring">84%</span><div><small>COURSE PROGRESS</small><strong>AI for Work</strong></div></div>
-          </div>
+          </form>
         </div>
       </section>
 
-      <section class="trust-strip" aria-label="Topics covered">
-        <p>Built for people working with</p>
-        <div class="trust-list">
-          <span><i>✦</i> Artificial Intelligence</span>
-          <span><i>⌁</i> Productivity</span>
-          <span><i>▦</i> Automation</span>
-          <span><i>◎</i> Content Systems</span>
+      <section class="split" id="courses">
+        <div class="stage" data-shape="play" aria-hidden="true"></div>
+        <div class="content">
+          <h2 class="dots">Learn it with me</h2>
+          <p class="lede dots">Practical courses for using AI in your everyday work.</p>
+          <ul class="courses" id="courseList"></ul>
         </div>
       </section>
 
-      <section class="section intro-section" id="about">
-        <div class="section-heading centered reveal">
-          <p class="section-kicker">One place. Three clear paths.</p>
-          <h2>Stay informed. Learn the tools.<br /><em>Build what comes next.</em></h2>
-          <p>Cut through the noise with focused updates and practical AI education.</p>
-        </div>
-        <div class="feature-grid">
-          <article class="feature-card reveal">
-            <div class="feature-visual news-visual">
-              <div class="orbit orb-one"></div><div class="orbit orb-two"></div>
-              <div class="ai-core"><span>AI</span></div>
-              <div class="data-chip chip-left"><i></i> 12 tool launches</div>
-              <div class="data-chip chip-right"><i></i> 5 key changes</div>
-            </div>
-            <div class="feature-copy"><span class="feature-number">01</span><h3>Daily AI briefing</h3><p>The developments that matter, explained clearly in a short daily read.</p><a href="#updates">Read today's update <span>→</span></a></div>
-          </article>
-          <article class="feature-card reveal">
-            <div class="feature-visual library-visual">
-              <div class="tool-cards">
-                <div class="tool-card tc-one"><span>✦</span><strong>Agents</strong><small>Workflows</small></div>
-                <div class="tool-card tc-two"><span>⌁</span><strong>Writing</strong><small>Content</small></div>
-                <div class="tool-card tc-three"><span>◎</span><strong>Analysis</strong><small>Insights</small></div>
-              </div>
-            </div>
-            <div class="feature-copy"><span class="feature-number">02</span><h3>Practical tool library</h3><p>Curated AI tools with clear uses, real examples and honest notes.</p><a href="#tools">Explore the tools <span>→</span></a></div>
-          </article>
-          <article class="feature-card reveal">
-            <div class="feature-visual course-visual">
-              <div class="course-book"><span>AI</span><strong>WORKSHOP</strong><i></i><i></i><i></i></div>
-              <div class="progress-badge"><strong>84%</strong><small>completed</small></div>
-            </div>
-            <div class="feature-copy"><span class="feature-number">03</span><h3>Guided courses</h3><p>Learn through focused lessons, templates and practical assignments.</p><a href="#learn">Browse courses <span>→</span></a></div>
-          </article>
+      <section class="split flip" id="news">
+        <div class="stage" data-shape="paper" aria-hidden="true"></div>
+        <div class="content">
+          <h2 class="dots">The latest AI news</h2>
+          <p class="lede dots" id="newsNote">Headlines from trusted sources, linked to the full story.</p>
+          <ol class="stories" id="stories"></ol>
         </div>
       </section>
 
-      <section class="section updates-section" id="updates">
-        <div class="updates-layout">
-          <div class="updates-copy reveal">
-            <p class="section-kicker">Daily intelligence</p>
-            <h2>Know what matters.<br /><em>Skip the noise.</em></h2>
-            <p>Every day, the biggest AI developments are distilled into a short briefing with context and practical use cases.</p>
-            <ul class="check-list">
-              <li><span>✓</span> Short, focused daily updates</li>
-              <li><span>✓</span> Real use cases for work and business</li>
-              <li><span>✓</span> Tools worth trying, clearly explained</li>
-            </ul>
-            <a class="inline-link" href="#">Read today's update <span>→</span></a>
-          </div>
-          <div class="news-feed reveal">
-            <div class="feed-toolbar"><strong>Today's briefing</strong><span>31 December</span></div>
-            <article class="feed-item featured">
-              <div class="feed-image image-main"><span>THE<br />BRIEF</span></div>
-              <div class="feed-copy"><small>THE BIG STORY • 5 MIN</small><h3>How AI agents are changing the way small teams work</h3><p>The useful shift, the limits, and the workflows worth watching.</p></div>
-            </article>
-            <article class="feed-item">
-              <div class="feed-image image-tools"><span>TOOLS</span></div>
-              <div class="feed-copy"><small>NEW RELEASE • 3 MIN</small><h3>Six tools added to the December list</h3></div>
-              <span class="feed-arrow">→</span>
-            </article>
-            <article class="feed-item">
-              <div class="feed-image image-work"><span>WORK</span></div>
-              <div class="feed-copy"><small>PLAYBOOK • 4 MIN</small><h3>A useful AI workflow for content teams</h3></div>
-              <span class="feed-arrow">→</span>
-            </article>
-          </div>
+      <section class="split" id="resources">
+        <div class="stage" data-shape="sprout" aria-hidden="true"></div>
+        <div class="content">
+          <h2 class="dots">Good places to start</h2>
+          <p class="lede dots">Resources from other teachers. Tell me where you are and I'll show you what fits.</p>
+          <div class="picker" id="picker" role="group" aria-label="Where are you with AI?"></div>
+          <ul class="resources" id="resourceList" aria-live="polite"></ul>
         </div>
       </section>
 
-      <section class="section tools-section" id="tools">
-        <div class="section-heading centered reveal">
-          <p class="section-kicker">The AI tool library</p>
-          <h2>Find the right tool for<br /><em>the work you need done.</em></h2>
-        </div>
-        <div class="tool-grid">
-          <article class="tool-category reveal"><span class="category-icon">✦</span><div><small>12 TOOLS</small><h3>Writing & research</h3><p>Draft, research and think faster.</p></div><a href="#">Explore <span>→</span></a></article>
-          <article class="tool-category reveal"><span class="category-icon">⌁</span><div><small>8 TOOLS</small><h3>Image & video</h3><p>Create visual content at speed.</p></div><a href="#">Explore <span>→</span></a></article>
-          <article class="tool-category reveal"><span class="category-icon">◎</span><div><small>10 TOOLS</small><h3>Automation</h3><p>Build connected AI workflows.</p></div><a href="#">Explore <span>→</span></a></article>
-          <article class="tool-category reveal"><span class="category-icon">▦</span><div><small>7 TOOLS</small><h3>Analytics</h3><p>Turn information into insight.</p></div><a href="#">Explore <span>→</span></a></article>
-        </div>
-      </section>
-
-      <section class="section learn-section" id="learn">
-        <div class="learn-heading reveal">
-          <div><p class="section-kicker">Learn by doing</p><h2>Courses built for real use</h2></div>
-          <a class="button button-secondary" href="#">View all courses <span>→</span></a>
-        </div>
-        <div class="course-grid">
-          <article class="course-card reveal">
-            <div class="course-cover cover-green">
-              <span class="course-tag">Bestseller</span>
-              <div class="cover-art"><div class="agent-window"><i></i><i></i><i></i></div><strong>AI<br />Agents</strong></div>
-            </div>
-            <div class="course-info"><p>BEGINNER • 12 LESSONS</p><h3>AI Agents for Everyday Work</h3><div class="course-meta"><span>4.9 rating</span><span>•</span><span>Practical</span></div><a href="#">View course <span>→</span></a></div>
-          </article>
-          <article class="course-card reveal">
-            <div class="course-cover cover-mint">
-              <span class="course-tag">New</span>
-              <div class="cover-art"><div class="prompt-panel"><i></i><i></i><b></b></div><strong>Prompt<br />Systems</strong></div>
-            </div>
-            <div class="course-info"><p>ALL LEVELS • 8 LESSONS</p><h3>Build Better Prompts</h3><div class="course-meta"><span>4.8 rating</span><span>•</span><span>Templates</span></div><a href="#">View course <span>→</span></a></div>
-          </article>
-          <article class="course-card reveal">
-            <div class="course-cover cover-dark">
-              <div class="cover-art"><div class="workflow-panel"><i></i><i></i><i></i></div><strong>AI<br />Workflow</strong></div>
-            </div>
-            <div class="course-info"><p>INTERMEDIATE • 10 LESSONS</p><h3>Automate Your Content System</h3><div class="course-meta"><span>4.9 rating</span><span>•</span><span>Hands-on</span></div><a href="#">View course <span>→</span></a></div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section community-section" id="community">
-        <div class="community-card reveal">
-          <div class="community-copy">
-            <p class="section-kicker">Join the community</p>
-            <h2>Make better decisions<br />with better information.</h2>
-            <p>Get the daily AI briefing and a curated look at the tools shaping your future of work.</p>
-            <form class="subscribe-form" id="subscribeForm">
-              <label class="sr-only" for="email">Email address</label>
-              <input id="email" type="email" placeholder="Enter your email address" required />
-              <button type="submit">Join free <span>→</span></button>
-            </form>
-            <small class="form-note">Free daily briefing. No noise. Unsubscribe anytime.</small>
-          </div>
-          <div class="community-visual" aria-hidden="true">
-            <div class="community-orb"></div>
-            <div class="community-chip chip-daily"><span>AI</span><strong>Daily briefing</strong><small>Every weekday</small></div>
-            <div class="community-chip chip-tools"><span>✦</span><strong>184 tools</strong><small>Reviewed & curated</small></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section faq-section">
-        <div class="faq-layout">
-          <div class="faq-heading reveal"><p class="section-kicker">Questions</p><h2>Everything you may want to know</h2>          <p>Need help choosing a course or finding a tool?</p><a href="mailto:hello@nakulchaudharyai.com">Talk to the team →</a></div>
-          <div class="faq-list reveal">
-            <details open><summary>Who is Nakul AI for?<span>−</span></summary><p>It is for creators, professionals and business owners who want to understand AI and use the right tools with confidence.</p></details>
-            <details><summary>How often are daily updates published?<span>+</span></summary><p>The main briefing is published every weekday, covering the most useful releases, research and practical changes.</p></details>
-            <details><summary>Are courses suitable for beginners?<span>+</span></summary><p>Yes. Courses start with fundamentals and add practical templates, guided exercises and real examples.</p></details>
-            <details><summary>Are the tools reviewed by humans?<span>+</span></summary><p>Yes. Tools are selected and summarized with clear use cases, limitations and practical evaluation.</p></details>
-          </div>
-        </div>
+      <section class="follow" id="follow">
+        <h2>Follow along</h2>
+        <p>I post about AI here. Pick the one you already use.</p>
+        <ul id="socialList"></ul>
       </section>
     </main>
 
-    <footer class="footer">
-      <div class="footer-main">
-        <div class="footer-brand"><a class="brand" href="#top"><span class="brand-mark"><span></span><span></span><span></span></span><span>Nakul<span>AI</span></span></a><p>Daily AI intelligence for people who want to learn, build and stay ahead.</p></div>
-        <div class="footer-column"><strong>Explore</strong><a href="#updates">Daily AI</a><a href="#tools">Tool library</a><a href="#learn">Courses</a></div>
-        <div class="footer-column"><strong>Company</strong><a href="#about">About</a><a href="#community">Community</a><a href="mailto:hello@nakulchaudharyai.com">Contact</a></div>
-        <div class="footer-column"><strong>Social</strong><a href="#">Instagram ↗</a><a href="#">YouTube ↗</a><a href="#">LinkedIn ↗</a></div>
-      </div>
-      <div class="footer-bottom"><span>© 2026 Nakul AI</span><div><a href="#">Privacy</a><a href="#">Terms</a></div></div>
+    <footer>
+      <span>© 2026 Nakul Chaudhary</span>
+      <a href="#top">Back to top</a>
     </footer>
-    <div class="toast" id="toast" role="status" aria-live="polite"><span>✓</span><div><strong>You're on the list</strong><small>Your daily AI briefing is on its way.</small></div></div>
-    <script src="./script.js"></script>
+
+    <noscript><p class="noscript">Turn on JavaScript to see the news, courses and links.</p></noscript>
+    <script src="content.js"></script>
+    <script src="data/news.js"></script>
+    <script src="script.js"></script>
   </body>
 </html>
